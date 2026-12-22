@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,45:0B1F3A,100:1D4ED8&height=230&section=header&text=Udeep%20Chowdary&fontSize=52&fontColor=EAF2FF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%26%20AI%20Developer%20%20%E2%80%A2%20%20LLMs%20%2F%20RAG%20%20%E2%80%A2%20%20Computer%20Vision&descAlignY=60&descSize=18" width="100%" alt="Udeep Chowdary — Full-Stack and AI Developer" />
+<img src="./banner.svg" width="100%" alt="Udeep Chowdary — Full-Stack & AI Developer" />
 
-<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1100&color=7DB7FF&center=true&vCenter=true&width=760&height=55&lines=Software+Engineer+%C2%B7+Full-Stack+%26+AI+Developer;Building+React%2FNode.js+apps+%26+Python+RAG+pipelines;Learning+deeply.+Building+usefully.+Shipping+often." alt="Software Engineer, Full-Stack & AI Developer; Building React/Node.js apps & Python RAG pipelines; Learning deeply, building usefully, shipping often" /></a>
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1100&color=7DB7FF&center=true&vCenter=true&width=800&height=48&lines=Building+React%2FNode.js+apps+%26+Python+RAG+pipelines;LLMs+%C2%B7+RAG+%C2%B7+Computer+Vision+%C2%B7+Full-Stack;Learning+deeply.+Building+usefully.+Shipping+often." alt="Building React/Node.js apps & Python RAG pipelines; LLMs, RAG, Computer Vision, Full-Stack; Learning deeply, building usefully, shipping often" /></a>
 
 <br/>
 
