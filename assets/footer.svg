@@ -1,0 +1,58 @@
+<svg width="100%" height="148" viewBox="0 0 1200 148" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyF" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#050a18"/>
+      <stop offset="60%" stop-color="#0e2245"/>
+      <stop offset="100%" stop-color="#2c4f78"/>
+    </linearGradient>
+    <linearGradient id="cF" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9cb7d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d2042" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="bF" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b4a73" stop-opacity="0.4"/>
+      <stop offset="50%" stop-color="#e8d9c5" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#2b4a73" stop-opacity="0.4"/>
+    </linearGradient>
+    <filter id="blurF"><feGaussianBlur stdDeviation="8"/></filter>
+    <clipPath id="clipF"><rect x="1" y="1" width="1198" height="146" rx="18"/></clipPath>
+    <style>
+      .tw { animation: tw 3.2s ease-in-out infinite; }
+      .tw2 { animation: tw 4.1s ease-in-out infinite 1.1s; }
+      .dr { animation: dr 20s ease-in-out infinite; }
+      @keyframes tw { 0%,100%{opacity:0.3;} 50%{opacity:1;} }
+      @keyframes dr { 0%,100%{transform:translateX(0);} 50%{transform:translateX(22px);} }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clipF)">
+    <rect width="1200" height="148" fill="url(#skyF)"/>
+
+    <g fill="#e6effb">
+      <circle class="tw" cx="94" cy="36" r="1.3"/>
+      <circle cx="198" cy="24" r="0.9" opacity="0.55"/>
+      <circle class="tw2" cx="312" cy="48" r="1.4"/>
+      <circle cx="446" cy="26" r="1.0" opacity="0.5"/>
+      <circle class="tw" cx="764" cy="30" r="1.2" fill="#e8d9c5"/>
+      <circle cx="888" cy="44" r="0.9" opacity="0.5"/>
+      <circle class="tw2" cx="1012" cy="28" r="1.4"/>
+      <circle cx="1126" cy="52" r="1.0" opacity="0.55"/>
+    </g>
+
+    <g filter="url(#blurF)">
+      <ellipse class="dr" cx="240" cy="144" rx="340" ry="34" fill="url(#cF)"/>
+      <ellipse cx="780" cy="142" rx="410" ry="38" fill="url(#cF)"/>
+    </g>
+
+    <text x="600" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700" fill="#eef4ff" letter-spacing="-0.2">
+      Keep looking up. Keep building.
+    </text>
+    <text x="600" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#cdddf0" letter-spacing="0.4">
+      Open to Software Engineering &amp; AI/ML internships · hackathons · open source
+    </text>
+    <text x="600" y="122" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#e8d9c5" opacity="0.85">
+      ✦  Thanks for stopping by  ✦
+    </text>
+  </g>
+  <rect x="1" y="1" width="1198" height="146" rx="18" fill="none" stroke="url(#bF)" stroke-width="1.2"/>
+</svg>

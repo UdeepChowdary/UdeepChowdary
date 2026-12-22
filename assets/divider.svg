@@ -1,0 +1,21 @@
+<svg width="100%" height="26" viewBox="0 0 1200 26" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ln" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3c68" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#5d84b2" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#e8d9c5" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#5d84b2" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#1e3c68" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .tw { animation: tw 3.2s ease-in-out infinite; }
+      .tw2 { animation: tw 3.8s ease-in-out infinite 1.2s; }
+      @keyframes tw { 0%,100%{opacity:0.35;} 50%{opacity:1;} }
+    </style>
+  </defs>
+  <line x1="20" y1="13" x2="574" y2="13" stroke="url(#ln)" stroke-width="1.2"/>
+  <line x1="626" y1="13" x2="1180" y2="13" stroke="url(#ln)" stroke-width="1.2"/>
+  <circle class="tw2" cx="556" cy="13" r="1.6" fill="#b8d4f8"/>
+  <path class="tw" d="M600 4 L602 10.5 L608.5 13 L602 15.5 L600 22 L598 15.5 L591.5 13 L598 10.5 Z" fill="#efe4d2"/>
+  <circle class="tw2" cx="644" cy="13" r="1.6" fill="#b8d4f8"/>
+</svg>

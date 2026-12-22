@@ -1,0 +1,60 @@
+<svg width="100%" height="236" viewBox="0 0 1200 236" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071226"/>
+      <stop offset="55%" stop-color="#0d2143"/>
+      <stop offset="100%" stop-color="#142d52"/>
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6b93c2" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#d9cbb8" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8d9c5" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#7fa4c9" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#7fa4c9" stop-opacity="0.1"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .tw { animation: tw 3.4s ease-in-out infinite; }
+      @keyframes tw { 0%,100%{opacity:0.45;} 50%{opacity:1;} }
+    </style>
+  </defs>
+
+  <!-- Subtle starry ambient card -->
+  <rect x="1" y="1" width="1198" height="234" rx="18" fill="url(#bg)" stroke="url(#cardStroke)" stroke-width="1.2"/>
+
+  <!-- Scattered soft stars -->
+  <circle cx="1115" cy="34" r="1.4" fill="#e8d9c5" class="tw"/>
+  <circle cx="1152" cy="74" r="1.0" fill="#b8d4f8" opacity="0.5"/>
+  <circle cx="1074" cy="56" r="0.9" fill="#dcebff" opacity="0.4"/>
+  <circle cx="1142" cy="194" r="1.3" fill="#b8d4f8" class="tw"/>
+  <circle cx="612" cy="28" r="1.0" fill="#dcebff" opacity="0.35"/>
+
+  <!-- Vertical timeline rail -->
+  <line x1="48" y1="42" x2="48" y2="202" stroke="url(#rail)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Entry 1: KalCouncil (Current / Active) -->
+  <circle cx="48" cy="48" r="10" fill="#e8d9c5" fill-opacity="0.18"/>
+  <circle class="tw" cx="48" cy="48" r="5" fill="#e8d9c5" filter="url(#glow)"/>
+
+  <text x="76" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#edf4ff">President — KalCouncil (Kalvium Student Council)</text>
+  <text x="1152" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#e8d9c5">DEC 2026 – PRESENT</text>
+  <text x="76" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#9ab7d6">SRM University AP · Amaravati</text>
+  <text x="76" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#cdddf0">Elected to represent 270+ Kalvium undergraduates across cohorts — leading coding workshops, hackathons, and faculty initiatives.</text>
+
+  <!-- Subtle divider between entries -->
+  <line x1="76" y1="118" x2="1152" y2="118" stroke="#2d4c77" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Entry 2: SmartBridge & APSCHE -->
+  <circle cx="48" cy="148" r="9" fill="#8bb5e2" fill-opacity="0.16"/>
+  <circle cx="48" cy="148" r="4.5" fill="#8bb5e2" filter="url(#glow)"/>
+
+  <text x="76" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#edf4ff">Google Cloud Generative AI Virtual Intern</text>
+  <text x="1152" y="148" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#9ec2e8">JUL 2026 – AUG 2026</text>
+  <text x="76" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#9ab7d6">SmartBridge &amp; APSCHE</text>
+  <text x="76" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14" fill="#cdddf0">Built a hybrid BiLSTM + BERT emotion-classification pipeline, integrated Gemini API structured prompting, and deployed a real-time Streamlit web app.</text>
+</svg>
