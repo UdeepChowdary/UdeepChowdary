@@ -72,7 +72,7 @@ I’m **Naripeddi Udeep Chowdary** — a **B.Tech CSE undergraduate specializing
   <h4>🧭 <a href="https://github.com/UdeepChowdary/DevPilot_AI">DevPilot AI</a></h4>
   <sub>Offline-first resume ATS scorer, GitHub portfolio auditor, mock interview coach, and LeetCode Python AST analyzer.</sub><br/><br/>
   <code>Next.js</code> <code>FastAPI</code> <code>Python</code> <code>AST</code><br/><br/>
-  <a href="https://github.com/UdeepChowdary/DevPilot_AI">Repository</a> &nbsp;·&nbsp; <a href="https://dev-pilot3-ai.vercel.app">Live Demo ↗</a>
+  <a href="https://github.com/UdeepChowdary/DevPilot_AI">Repository</a> &nbsp;·&nbsp; <a href="https://www.devpilotai.app/">Live Demo ↗</a>
 </td>
 <td width="50%" valign="top">
   <a href="https://algo-viz-zz.vercel.app"><img src="./assets/preview-algovizz.png" width="100%" alt="AlgoVizZZ live hero preview" /></a>
