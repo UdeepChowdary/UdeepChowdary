@@ -5,11 +5,11 @@
 <br/>
 
 <p align="center">
-  <a href="https://my-portfolio-bay-six-97.vercel.app/"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/udeep-chowdary-naripeddi"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://leetcode.com/u/udeep2006/"><img src="./assets/btn-leetcode.svg" height="36" alt="LeetCode" /></a>&nbsp;
-  <a href="mailto:Udeep.chowdary.s83@kalvium.community"><img src="./assets/btn-email.svg" height="36" alt="Email" /></a>&nbsp;
-  <a href="https://github.com/UdeepChowdary/UdeepChowdary/blob/main/UdeepChowdaryNaripeddi_resume_3.pdf"><img src="./assets/btn-resume.svg" height="36" alt="Resume" /></a>
+  <a href="https://my-portfolio-bay-six-97.vercel.app/"><img src="./assets/btn-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/udeep-chowdary-naripeddi"><img src="./assets/btn-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://leetcode.com/u/udeep2006/"><img src="./assets/btn-leetcode.svg" height="38" alt="LeetCode" /></a>&nbsp;
+  <a href="mailto:Udeep.chowdary.s83@kalvium.community"><img src="./assets/btn-email.svg" height="38" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/UdeepChowdary/UdeepChowdary/blob/main/UdeepChowdaryNaripeddi_resume_3.pdf"><img src="./assets/btn-resume.svg" height="38" alt="Resume" /></a>
 </p>
 
 </div>
@@ -20,7 +20,7 @@
 
 <table>
 <tr>
-<td width="58%" valign="middle">
+<td width="60%" valign="middle">
 
 I’m **Naripeddi Udeep Chowdary** — a **B.Tech CSE undergraduate specializing in AI & Future Technologies** at **SRM University AP, Amaravati** (**9.07 CGPA**, 2024–2028).
 
@@ -33,9 +33,9 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 - **Off-screen:** PC gaming, **Figma UI/UX**, and **running local LLMs**
 
 </td>
-<td width="42%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="320" alt="Late-night coding scene" />
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="320" alt="Late-night pixel coding scene" />
 
 </td>
 </tr>
@@ -43,7 +43,7 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 
 <br/>
 
-<img src="./assets/sec-experience.svg" width="100%" alt="02 Experience & Leadership" />
+<img src="./assets/sec-experience.svg" width="100%" alt="02 Experience" />
 
 <img src="./assets/experience.svg" width="100%" alt="Timeline: President of KalCouncil (Dec 2026 – Present) and Google Cloud Generative AI Virtual Intern at SmartBridge & APSCHE (Jul – Aug 2026)" />
 
@@ -113,7 +113,7 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 
 <br/>
 
-<img src="./assets/sec-milestones.svg" width="100%" alt="04 Milestones & Recognition" />
+<img src="./assets/sec-milestones.svg" width="100%" alt="04 Achievements" />
 
 <img src="./assets/achievements.svg" width="100%" alt="Achievements: 1st Place IEEE Genesis Hackathon, 3rd Place AIFT Challenge, 5th Place Hack MSC 2.0, Google AI Professional Certificate" />
 
@@ -123,23 +123,19 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 
 <br/>
 
-<img src="./assets/sec-stack.svg" width="100%" alt="05 Tech Constellation" />
+<img src="./assets/sec-stack.svg" width="100%" alt="05 Tech Stack" />
 
-<img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack Matrix: Languages, Frontend, Backend & Data, AI & Tools, and Core CS Foundations" />
+<img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack Matrix: Languages, Frontend, Backend & Data, AI & Tools, and Core Focus" />
 
 <br/><br/>
 
-<img src="./assets/sec-activity.svg" width="100%" alt="06 GitHub Observatory" />
+<img src="./assets/sec-activity.svg" width="100%" alt="06 GitHub Stats" />
 
-<img src="./assets/github-telemetry.svg" width="100%" alt="GitHub Observatory: 772 contributions, 49 original repos, language spectrum, and 2026 momentum constellation" />
+<img src="./assets/github-telemetry.svg" width="100%" alt="Pixel GitHub Stats: contributions, repos, PRs, stars, streak, language spectrum, and contribution skyline" />
 
-<br/>
+<br/><br/>
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=UdeepChowdary&background=071329&border=2f5079&stroke=234066&ring=e8d9c5&fire=e8d9c5&currStreakLabel=e8d9c5&sideLabels=b8d4f8&dates=8fb3d9&currStreakNum=f3f7ff&sideNums=f3f7ff&border_radius=14" alt="GitHub contribution streak" />
-
-<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/UdeepChowdary/UdeepChowdary/output/github-contribution-grid-snake-dark.svg" />
@@ -151,4 +147,4 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 
 <br/>
 
-<a href="https://www.linkedin.com/in/udeep-chowdary-naripeddi"><img src="./assets/footer.svg" width="100%" alt="Keep looking up. Keep building. Open to Software Engineering and AI/ML internships, hackathons, and open source." /></a>
+<a href="https://www.linkedin.com/in/udeep-chowdary-naripeddi"><img src="./assets/footer.svg" width="100%" alt="Keep building — Open to Software Engineering and AI/ML internships, hackathons, and open source." /></a>

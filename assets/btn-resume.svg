@@ -1,19 +1,7 @@
-<svg width="126" height="38" viewBox="0 0 126 38" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#132c54"/>
-      <stop offset="100%" stop-color="#234878"/>
-    </linearGradient>
-    <linearGradient id="st" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#e8d9c5" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#8bb5e2" stop-opacity="0.55"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.75" y="0.75" width="124.5" height="36.5" rx="11" fill="url(#bg)" stroke="url(#st)" stroke-width="1.3"/>
-  <g transform="translate(22,11)" fill="none" stroke="#e8d9c5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M3 1.5 h6.5 l3.5 3.5 v9.5 h-10 z"/>
-    <line x1="5.5" y1="8" x2="10.5" y2="8"/>
-    <line x1="5.5" y1="11" x2="10.5" y2="11"/>
-  </g>
-  <text x="45" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f8fbff" letter-spacing="0.8">RESUME</text>
+<svg width="132" height="40" viewBox="0 0 132 40" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+  <polygon points="6,2 126,2 126,6 130,6 130,34 126,34 126,38 6,38 6,34 2,34 2,6 6,6" fill="#0d2143" stroke="#f7ede0" stroke-width="2" shape-rendering="crispEdges"/>
+  <rect x="6" y="4" width="120" height="2" fill="#f7ede0" opacity="0.35"/>
+  <rect x="6" y="34" width="120" height="2" fill="#030712" opacity="0.8"/>
+  <rect x="18" y="13" width="2" height="2" fill="#f7ede0"/><rect x="20" y="13" width="2" height="2" fill="#f7ede0"/><rect x="22" y="13" width="2" height="2" fill="#f7ede0"/><rect x="24" y="13" width="2" height="2" fill="#f7ede0"/><rect x="26" y="13" width="2" height="2" fill="#f7ede0"/><rect x="18" y="15" width="2" height="2" fill="#f7ede0"/><rect x="26" y="15" width="2" height="2" fill="#f7ede0"/><rect x="28" y="15" width="2" height="2" fill="#f7ede0"/><rect x="18" y="17" width="2" height="2" fill="#f7ede0"/><rect x="22" y="17" width="2" height="2" fill="#f7ede0"/><rect x="24" y="17" width="2" height="2" fill="#f7ede0"/><rect x="28" y="17" width="2" height="2" fill="#f7ede0"/><rect x="18" y="19" width="2" height="2" fill="#f7ede0"/><rect x="28" y="19" width="2" height="2" fill="#f7ede0"/><rect x="18" y="21" width="2" height="2" fill="#f7ede0"/><rect x="22" y="21" width="2" height="2" fill="#f7ede0"/><rect x="24" y="21" width="2" height="2" fill="#f7ede0"/><rect x="28" y="21" width="2" height="2" fill="#f7ede0"/><rect x="18" y="23" width="2" height="2" fill="#f7ede0"/><rect x="28" y="23" width="2" height="2" fill="#f7ede0"/><rect x="18" y="25" width="2" height="2" fill="#f7ede0"/><rect x="20" y="25" width="2" height="2" fill="#f7ede0"/><rect x="22" y="25" width="2" height="2" fill="#f7ede0"/><rect x="24" y="25" width="2" height="2" fill="#f7ede0"/><rect x="26" y="25" width="2" height="2" fill="#f7ede0"/><rect x="28" y="25" width="2" height="2" fill="#f7ede0"/>
+  <text x="42" y="25" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" font-weight="700" fill="#f2f7ff" letter-spacing="1.0">RESUME</text>
 </svg>
