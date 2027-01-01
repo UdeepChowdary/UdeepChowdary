@@ -35,7 +35,7 @@ I love shipping end-to-end **full-stack and AI products** — from clean React /
 </td>
 <td width="42%" align="center" valign="middle">
 
-<img src="./assets/about-card.svg" width="100%" alt="Sky Log Amaravati — 9.07 CGPA, 270+ students led, 772 yearly contributions, 3x Hackathon Top 5" />
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="320" alt="Late-night coding scene" />
 
 </td>
 </tr>
