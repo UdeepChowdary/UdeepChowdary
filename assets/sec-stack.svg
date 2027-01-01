@@ -1,0 +1,15 @@
+<svg width="100%" height="46" viewBox="0 0 1200 46" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ln" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e8d9c5" stop-opacity="0.72"/>
+      <stop offset="28%" stop-color="#6b93c2" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1e3c68" stop-opacity="0"/>
+    </linearGradient>
+    <style>.tw{animation:tw 3.4s ease-in-out infinite 0.3s;}@keyframes tw{0%,100%{opacity:0.4;}50%{opacity:1;}}</style>
+  </defs>
+  <path class="tw" d="M12 15 L13.8 20.4 L19.2 22.2 L13.8 24 L12 29.4 L10.2 24 L4.8 22.2 L10.2 20.4 Z" fill="#e8d9c5"/>
+  <text x="30" y="27" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#e8d9c5" letter-spacing="1.2">05</text>
+  <text x="58" y="28" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#f3f7ff" letter-spacing="-0.3">Tech Constellation</text>
+  <text x="1194" y="27" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7fa4c9" letter-spacing="1.1">STACK &amp; FOUNDATIONS</text>
+  <line x1="4" y1="41" x2="1196" y2="41" stroke="url(#ln)" stroke-width="1.2"/>
+</svg>

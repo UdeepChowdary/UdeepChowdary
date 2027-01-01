@@ -1,0 +1,170 @@
+<svg width="100%" height="312" viewBox="0 0 1200 312" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050d1e"/>
+      <stop offset="55%" stop-color="#0d2143"/>
+      <stop offset="100%" stop-color="#17325b"/>
+    </linearGradient>
+    <linearGradient id="st" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7fa4c9" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#e8d9c5" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8d9c5" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#7fa4c9" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0d2143" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5d84b2"/>
+      <stop offset="55%" stop-color="#b8d4f8"/>
+      <stop offset="100%" stop-color="#e8d9c5"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .tw { animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 0%,100%{opacity:0.45;} 50%{opacity:1;} }
+      .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; fill: #8fb3d9; }
+      .val { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 22px; font-weight: 800; fill: #f3f7ff; }
+    </style>
+  </defs>
+
+  <!-- Outer card frame -->
+  <rect x="1" y="1" width="1198" height="310" rx="18" fill="url(#bg)" stroke="url(#st)" stroke-width="1.2"/>
+
+  <!-- ===== TOP ROW: LEFT = Snapshot KPIs | RIGHT = Language Spectrum ===== -->
+
+  <!-- Left Panel: GitHub Snapshot (x: 24..588) -->
+  <g transform="translate(24, 22)">
+    <rect x="0" y="0" width="564" height="126" rx="14" fill="#071329" fill-opacity="0.78" stroke="#2f5079" stroke-opacity="0.72"/>
+    <circle class="tw" cx="22" cy="24" r="3" fill="#e8d9c5"/>
+    <text x="34" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#e8d9c5" letter-spacing="1.0">GITHUB SNAPSHOT</text>
+    <text x="542" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#7fa4c9">@UdeepChowdary · Jan 2027</text>
+
+    <!-- 4 KPI Columns -->
+    <g transform="translate(24, 62)">
+      <text x="0" y="0" class="val" fill="#e8d9c5">772</text>
+      <text x="0" y="20" class="lbl">CONTRIBS (1Y)</text>
+      <text x="0" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6f92b8">651 commits</text>
+    </g>
+    <line x1="164" y1="46" x2="164" y2="108" stroke="#254166"/>
+
+    <g transform="translate(184, 62)">
+      <text x="0" y="0" class="val">49</text>
+      <text x="0" y="20" class="lbl">ORIGINAL REPOS</text>
+      <text x="0" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6f92b8">53 public total</text>
+    </g>
+    <line x1="322" y1="46" x2="322" y2="108" stroke="#254166"/>
+
+    <g transform="translate(342, 62)">
+      <text x="0" y="0" class="val">34</text>
+      <text x="0" y="20" class="lbl">PULL REQUESTS</text>
+      <text x="0" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6f92b8">10 issues</text>
+    </g>
+    <line x1="454" y1="46" x2="454" y2="108" stroke="#254166"/>
+
+    <g transform="translate(474, 62)">
+      <text x="0" y="0" class="val">21</text>
+      <text x="0" y="20" class="lbl">STARS</text>
+      <text x="0" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#6f92b8">16 followers</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Language Spectrum (x: 612..1176) -->
+  <g transform="translate(612, 22)">
+    <rect x="0" y="0" width="564" height="126" rx="14" fill="#071329" fill-opacity="0.78" stroke="#2f5079" stroke-opacity="0.72"/>
+    <circle cx="22" cy="24" r="3" fill="#b8d4f8"/>
+    <text x="34" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#b8d4f8" letter-spacing="1.0">LANGUAGE SPECTRUM</text>
+    <text x="542" y="28" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#7fa4c9">Non-fork repos (bytes)</text>
+
+    <!-- Stacked bar (width: 516) -->
+    <!-- Python 38.6%=199.2, TS 30.2%=155.8, JS 20.1%=103.7, CSS 3.8%=19.6, Kotlin 2.8%=14.4, Other 4.5%=23.3 -->
+    <clipPath id="barClip"><rect x="24" y="48" width="516" height="14" rx="7"/></clipPath>
+    <g clip-path="url(#barClip)">
+      <rect x="24"    y="48" width="199.2" height="14" fill="#e8d9c5"/>
+      <rect x="223.2" y="48" width="155.8" height="14" fill="#8bb5e2"/>
+      <rect x="379.0" y="48" width="103.7" height="14" fill="#527db0"/>
+      <rect x="482.7" y="48" width="19.6"  height="14" fill="#3b608e"/>
+      <rect x="502.3" y="48" width="14.4"  height="14" fill="#c7b298"/>
+      <rect x="516.7" y="48" width="23.3"  height="14" fill="#243f62"/>
+    </g>
+
+    <!-- Legend (2 rows × 3 cols) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">
+      <circle cx="30" cy="84" r="4" fill="#e8d9c5"/>
+      <text x="42" y="88" fill="#e8f1fc">Python <tspan fill="#8fb3d9">38.6%</tspan></text>
+
+      <circle cx="204" cy="84" r="4" fill="#8bb5e2"/>
+      <text x="216" y="88" fill="#e8f1fc">TypeScript <tspan fill="#8fb3d9">30.2%</tspan></text>
+
+      <circle cx="394" cy="84" r="4" fill="#527db0"/>
+      <text x="406" y="88" fill="#e8f1fc">JavaScript <tspan fill="#8fb3d9">20.1%</tspan></text>
+
+      <circle cx="30" cy="108" r="4" fill="#3b608e"/>
+      <text x="42" y="112" fill="#e8f1fc">CSS <tspan fill="#8fb3d9">3.8%</tspan></text>
+
+      <circle cx="204" cy="108" r="4" fill="#c7b298"/>
+      <text x="216" y="112" fill="#e8f1fc">Kotlin <tspan fill="#8fb3d9">2.8%</tspan></text>
+
+      <circle cx="394" cy="108" r="4" fill="#243f62"/>
+      <text x="406" y="112" fill="#e8f1fc">Other <tspan fill="#8fb3d9">4.5%</tspan></text>
+    </g>
+  </g>
+
+  <!-- ===== BOTTOM ROW: 12-Month Contribution Momentum Constellation ===== -->
+  <g transform="translate(24, 164)">
+    <rect x="0" y="0" width="1152" height="124" rx="14" fill="#071329" fill-opacity="0.78" stroke="#2f5079" stroke-opacity="0.72"/>
+    <circle class="tw" cx="22" cy="22" r="2.8" fill="#e8d9c5"/>
+    <text x="34" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#e8d9c5" letter-spacing="1.0">SHIPPING MOMENTUM · 2026</text>
+    <text x="1130" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#9cc0e6">Peak: Nov 2026 · Longest streak: 12d</text>
+
+    <!-- Baseline grid -->
+    <line x1="42" y1="98" x2="1110" y2="98" stroke="#233f63" stroke-width="1"/>
+    <line x1="42" y1="71" x2="1110" y2="71" stroke="#1b3352" stroke-width="0.8" stroke-dasharray="3 6"/>
+    <line x1="42" y1="48" x2="1110" y2="48" stroke="#1b3352" stroke-width="0.8" stroke-dasharray="3 6"/>
+
+    <!-- Monthly points (Feb..Dec 2026, max 188 → y=48, min 0 → y=98, scale=50/188=0.266) -->
+    <path d="M52 98 L156.8 95.9 L261.6 98 L366.4 74.6 L471.2 90.0 L576 81.2 L680.8 87.6 L785.6 78.8 L890.4 78.3 L995.2 48.0 L1100 53.3 L1100 98 L52 98 Z" fill="url(#areaGrad)"/>
+    <polyline fill="none" stroke="url(#lineGrad)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"
+      points="52,98 156.8,95.9 261.6,98 366.4,74.6 471.2,90.0 576,81.2 680.8,87.6 785.6,78.8 890.4,78.3 995.2,48.0 1100,53.3"/>
+
+    <!-- Travelling pulse along momentum constellation -->
+    <circle r="2.8" fill="#fff5e2" filter="url(#glow)">
+      <animateMotion dur="5.8s" repeatCount="indefinite" path="M52,98 L156.8,95.9 L261.6,98 L366.4,74.6 L471.2,90.0 L576,81.2 L680.8,87.6 L785.6,78.8 L890.4,78.3 L995.2,48.0 L1100,53.3"/>
+    </circle>
+
+    <!-- Data star nodes -->
+    <circle cx="52"    cy="98"   r="2.4" fill="#527db0"/>
+    <circle cx="156.8" cy="95.9" r="2.6" fill="#6b93c2"/>
+    <circle cx="261.6" cy="98"   r="2.4" fill="#527db0"/>
+    <circle cx="366.4" cy="74.6" r="3.4" fill="#b8d4f8"/>
+    <circle cx="471.2" cy="90.0" r="2.8" fill="#7fa4c9"/>
+    <circle cx="576"   cy="81.2" r="3.2" fill="#9bc2eb"/>
+    <circle cx="680.8" cy="87.6" r="2.8" fill="#7fa4c9"/>
+    <circle cx="785.6" cy="78.8" r="3.3" fill="#b8d4f8"/>
+    <circle cx="890.4" cy="78.3" r="3.3" fill="#b8d4f8"/>
+    <circle cx="995.2" cy="48.0" r="4.6" fill="#e8d9c5" filter="url(#glow)" class="tw"/>
+    <circle cx="1100"  cy="53.3" r="4.0" fill="#efe4d2" filter="url(#glow)"/>
+
+    <!-- Peak value tags -->
+    <text x="995.2" y="39" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#e8d9c5">188</text>
+    <text x="1100"  y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#dcebff">168</text>
+
+    <!-- Month labels -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#7ea0c4" text-anchor="middle">
+      <text x="52"    y="114">FEB</text>
+      <text x="156.8" y="114">MAR</text>
+      <text x="261.6" y="114">APR</text>
+      <text x="366.4" y="114">MAY</text>
+      <text x="471.2" y="114">JUN</text>
+      <text x="576"   y="114">JUL</text>
+      <text x="680.8" y="114">AUG</text>
+      <text x="785.6" y="114">SEP</text>
+      <text x="890.4" y="114">OCT</text>
+      <text x="995.2" y="114" fill="#e8d9c5">NOV</text>
+      <text x="1100"  y="114" fill="#dcebff">DEC</text>
+    </g>
+  </g>
+</svg>

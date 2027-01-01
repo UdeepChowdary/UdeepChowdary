@@ -1,0 +1,19 @@
+<svg width="136" height="38" viewBox="0 0 136 38" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1d3d"/>
+      <stop offset="100%" stop-color="#17325b"/>
+    </linearGradient>
+    <linearGradient id="st" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8d9c5" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#6b93c2" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="134.5" height="36.5" rx="11" fill="url(#bg)" stroke="url(#st)" stroke-width="1.2"/>
+  <g transform="translate(22,11)" fill="none" stroke="#e8d9c5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5.8 3.2 L1.8 8 L5.8 12.8"/>
+    <path d="M10.2 3.2 L14.2 8 L10.2 12.8"/>
+    <line x1="6.8" y1="8" x2="12.2" y2="8"/>
+  </g>
+  <text x="46" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#f3f7ff" letter-spacing="0.8">LEETCODE</text>
+</svg>
